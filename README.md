@@ -1,6 +1,2 @@
 # Tictactoe
-# Tictactoe
-# Tictactoe
-# Tictactoe
-# Tictactoe
-# Tictactoe
+this file talks aboit tictactoe
